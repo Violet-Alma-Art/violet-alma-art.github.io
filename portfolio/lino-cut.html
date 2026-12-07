@@ -100,24 +100,37 @@
 
             <div class="grid-container">
               <!-- Add new grid items below this line -->
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-horizontal"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/moth.png"
                   alt=""
                 />
                 <h3>Moth</h3>
                 <p>lino print with ink</p>
               </div>
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-horizontal"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/mushroom.png"
                   alt=""
                 />
                 <h3>Mushrooms</h3>
 
                 <p>lino print with ink</p>
+              </div>
+            </div>
+
+            <div
+              id="modal01"
+              class="modal"
+              onclick="this.style.display = 'none'"
+            >
+              <span class="modal-close">X</span>
+              <div class="animate-zoom modal-content">
+                <img id="img01" class="modal-image" />
               </div>
             </div>
           </div>

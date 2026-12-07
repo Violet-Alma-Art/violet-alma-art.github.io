@@ -99,46 +99,59 @@
               buildings (particularly local Philadelphia favorites).
             </p>
             <hr class="divider" />
-
             <div class="grid-container">
-              <!-- Add new grid items below this line -->
-
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
                   src="../images/locustbar.jpg"
-                  alt=""
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                 />
-                <h3>Locust Bar</h3>
-                <p>pen and ink</p>
+                <h3>Locust House</h3>
+                <p1>pen and ink</p1>
               </div>
 
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-horizontal"
-                  src="../images/bird2.jpg"
-                  alt=""
-                />
-                <h3>Catbird</h3>
-                <p>watercolor</p>
-              </div>
-              <div class="grid-image-wrapper">
-                <img
-                  class="grid-image-horizontal"
-                  src="../images/bird3.jpg"
-                  alt=""
-                />
-                <h3>Chickadee</h3>
-                <p>watercolor</p>
-              </div>
-              <div class="grid-image-wrapper">
-                <img
-                  class="grid-image-vertical"
                   src="../images/bird.jpg"
-                  alt=""
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
+                  style="object-position: top"
                 />
                 <h3>Red Wing Black Bird</h3>
-                <p>watercolor</p>
+                <p1>watercolor</p1>
+              </div>
+
+              <div>
+                <img
+                  src="../images/bird2.jpg"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
+                  style="object-position: left"
+                />
+
+                <h3>Catbird</h3>
+                <p1>watercolor</p1>
+              </div>
+
+              <div>
+                <img
+                  src="../images/bird3.jpg"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
+                />
+                <h3>Chickadee</h3>
+                <p1>watercolor</p1>
+              </div>
+            </div>
+
+            <div
+              id="modal01"
+              class="modal"
+              onclick="this.style.display = 'none'"
+            >
+              <span class="modal-close">X</span>
+              <div class="animate-zoom modal-content">
+                <img id="img01" class="modal-image" />
               </div>
             </div>
           </div>

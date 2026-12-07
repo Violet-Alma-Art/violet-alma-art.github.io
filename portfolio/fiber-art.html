@@ -104,21 +104,33 @@
             <div class="grid-container">
               <!-- Add new grid items below this line -->
 
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/startquilt.jpg"
                 />
                 <h3>SawTooth Star</h3>
                 <p>wall quilt from repurposed materials</p>
               </div>
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/birdquilt.jpg"
                 />
                 <h3>Bird</h3>
                 <p>wall quilt from repurposed materials</p>
+              </div>
+            </div>
+            <div
+              id="modal01"
+              class="modal"
+              onclick="this.style.display = 'none'"
+            >
+              <span class="modal-close">X</span>
+              <div class="animate-zoom modal-content">
+                <img id="img01" class="modal-image" />
               </div>
             </div>
           </div>

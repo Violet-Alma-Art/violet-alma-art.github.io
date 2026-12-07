@@ -32,3 +32,9 @@ mobileSubMenuBtn.addEventListener("click", () => {
     mobileArrow.style.display = "inline";
   }
 });
+
+// This controls the pop out modal
+function LaunchModal(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+}

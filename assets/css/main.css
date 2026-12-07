@@ -40,11 +40,6 @@ header {
   width: 1000px;
 }
 
-.grid-container div {
-  padding: 10px;
-  text-align: center;
-}
-
 .divider {
   border: 1px solid var(--primary);
 }
@@ -125,6 +120,50 @@ h2 {
 h3 {
   font-size: 1.35em;
   margin: 0.5em;
+}
+
+/* Modal */
+.modal {
+  z-index: 3;
+  display: none;
+  padding-top: 100px;
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.modal-content {
+  display: flex;
+  place-items: center center;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+.modal-image {
+  max-width: 80vw;
+  max-height: 80vh;
+}
+
+.animate-zoom {
+  animation: animatezoom 0.6s;
+}
+
+.modal-close {
+  padding: 10px;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.modal-close:hover {
+  background-color: var(--secondary);
+}
+@keyframes animatezoom {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
 }
 
 /* Forms */
@@ -327,28 +366,42 @@ footer div {
 .contact-row {
   gap: 100px;
 }
+
+/* Grid */
+
 .grid-container {
   display: grid;
   grid-template-columns: auto auto;
   padding: 10px;
   gap: 50px;
 }
-.grid-image-wrapper {
-  align-self: center;
-  justify-self: center;
-  justify-content: center;
+
+.grid-container div {
+  padding: 10px;
+  text-align: center;
 }
 
-.grid-image-vertical {
-  width: 500px;
+.grid-container div img:hover {
+  opacity: 0.6;
 }
 
-.grid-image-horizontal {
-  height: 500px;
+.grid-container div h3 {
+  margin: 0;
 }
-.container {
-  width: 1200px;
+
+.grid-container div p {
+  margin: 0;
 }
+
+.grid-image {
+  width: 375px;
+  height: 375px;
+  overflow: hidden;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+}
+
 .row {
   display: flex;
   flex-direction: row;
@@ -364,8 +417,11 @@ footer div {
   object-fit: contain;
 }
 
+.container {
+  width: 1200px;
+}
 /* Sizes */
-
+/* Tablet View */
 @media screen and (max-width: 1280px) {
   .grid-container {
     display: grid;
@@ -423,13 +479,11 @@ footer div {
     padding: 10px;
   }
 
-  .grid-image-vertical {
-    width: 375px;
+  .grid-image {
+    width: 280px;
+    height: 280px;
   }
 
-  .grid-image-horizontal {
-    height: 375px;
-  }
   body,
   input,
   select,

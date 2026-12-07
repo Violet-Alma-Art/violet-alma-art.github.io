@@ -104,30 +104,46 @@
             <div class="grid-container">
               <!-- Add new grid items below this line -->
 
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/green-white-dress1.png"
                   alt=""
+                  style="object-position: top"
                 />
 
                 <p>Nevermore, 2019, Arcadia University</p>
               </div>
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/green-white-dress2.png"
                   alt=""
+                  style="object-position: top"
                 />
                 <p>Nevermore, 2019, Arcadia University</p>
               </div>
-              <div class="grid-image-wrapper">
+              <div>
                 <img
-                  class="grid-image-vertical"
+                  class="grid-image"
+                  onclick="LaunchModal(this)"
                   src="../images/purple-dress.png"
                   alt=""
+                  style="object-position: top"
                 />
                 <p>As You Like It, 2018, Arcadia University</p>
+              </div>
+            </div>
+            <div
+              id="modal01"
+              class="modal"
+              onclick="this.style.display = 'none'"
+            >
+              <span class="modal-close">X</span>
+              <div class="animate-zoom modal-content">
+                <img id="img01" class="modal-image" />
               </div>
             </div>
           </div>

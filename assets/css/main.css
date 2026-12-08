@@ -30,9 +30,11 @@
 }
 
 #contact-cta div h2,
-#contact-cta div p,
 #contact-cta div button {
   margin: 0;
+}
+#contact-cta p {
+  max-width: 60%;
 }
 
 #workspace-image {
@@ -64,6 +66,7 @@ header {
 
 #main-wrapper {
   padding: 1em 0 3em 0;
+  text-align: center;
 }
 
 .container {
@@ -319,8 +322,10 @@ button,
   text-decoration: none;
 }
 .mobile-menu {
-  color: black;
+  color: var(--text-color);
   display: none;
+  font-weight: bold;
+  font-size: 18px;
 }
 
 .mobile-submenu {
@@ -331,8 +336,9 @@ button,
 }
 
 .mobile-submenu div a {
-  font-size: 10px;
-  color: gray;
+  font-size: 14px;
+  color: var(--text-color);
+  font-weight: normal;
 }
 
 .moblie-arrow {
@@ -489,6 +495,10 @@ footer div {
   #main-wrapper {
     margin: 20px;
   }
+
+  #contact-cta p {
+    max-width: 80%;
+  }
 }
 
 /*Moblie view */
@@ -499,6 +509,9 @@ footer div {
     align-items: center;
   }
 
+  #contact-cta p {
+    max-width: 95%;
+  }
   .container {
     width: 960px;
   }
@@ -570,7 +583,6 @@ footer div {
   input[type="reset"],
   button,
   .button {
-    width: 100%;
     text-align: center;
     font-size: 1.25em !important;
   }

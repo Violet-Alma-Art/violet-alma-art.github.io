@@ -1,11 +1,7 @@
 @import url("firefox.css");
 
 @font-face {
-  font-family: CreatoDisplayRegular; /* set name */
-  src: url(./../fonts/CreatoDisplay-Regular.otf); /* url of the font */
-}
-@font-face {
-  font-family: CreatoDisplayThin; /* set name */
+  font-family: BlackTakora; /* set name */
   src: url(./../fonts/BlackTakora-Regular.ttf); /* url of the font */
 }
 
@@ -83,20 +79,15 @@ header {
 body {
   background-color: white;
   letter-spacing: 0.15rem;
-  font-family: CreatoDisplayRegular;
   font-size: 13pt;
   line-height: 2.25em;
   color: var(--text-color);
-}
-
-p {
-  font-family: CreatoDisplayRegular;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 input,
 select,
 textarea {
-  font-family: CreatoDisplayRegular;
   font-size: 13pt;
   font-weight: 300;
   line-height: 1em;
@@ -135,7 +126,7 @@ h4,
 h5,
 h6 {
   font-weight: 800;
-  font-family: CreatoDisplayThin;
+  font-family: BlackTakora;
 }
 
 h1 a,
@@ -261,7 +252,7 @@ button,
   text-decoration: none;
   border-radius: 6px;
   letter-spacing: 0.15em;
-  font-family: CreatoDisplayRegular;
+  font-family: Arial, Helvetica, sans-serif;
   outline: 0;
   border: 0;
   cursor: pointer;
@@ -276,7 +267,7 @@ button,
   right: 0;
   top: 14px;
   font-size: 0.9em;
-  font-family: CreatoDisplayRegular;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 #nav ul {
@@ -361,7 +352,7 @@ button,
   margin: 0;
   color: inherit;
   background-color: inherit;
-  font-family: CreatoDisplayRegular;
+  font-family: Arial, Helvetica, sans-serif;
   font-weight: 800;
   font-size: 15.6px;
 }

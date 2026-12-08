@@ -4,9 +4,9 @@
 
 In any of the files under `/portfolio` you can add a new entry into the grid. The items display in order.
 
-1. Add new image to the `/images` folder
+### 1. Add new image to the `/images` folder
 
-2. Add new entry in your desired file
+### 2. Add new entry in your desired file
 
 A new entry looks like:
 
@@ -25,7 +25,7 @@ A new entry looks like:
 
 Add this file under the line `<!-- add new entry below this line -->`.
 
-3. (optional) Position preview image
+### 3. (optional) Position preview image
 
 All image previews default to the center of the image. If you would like to arrange it differently, you can add `style="object-position: VALUE` to your image tag.
 

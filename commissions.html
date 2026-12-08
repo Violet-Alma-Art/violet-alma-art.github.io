@@ -126,6 +126,7 @@
                 <input
                   type="text"
                   name="name"
+                  id="name"
                   required
                   width="inhert"
                   maxlength="20"
@@ -134,13 +135,14 @@
                 <input
                   type="email"
                   name="email"
+                  id="email"
                   required
                   maxlength="20"
                   pattern="/^[a-zA-Z0-9.!#$%&’*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/"
                 />
 
                 <label for="project-type">Type of project</label>
-                <select name="project-type" id="project-typet">
+                <select name="project-type" id="project-type">
                   <option value="">--Please choose an option--</option>
                   <option value="watercolor-animals">
                     Watercolor - Animals
@@ -153,12 +155,14 @@
                 </select>
 
                 <label for="timeline">Prefered Timeline</label>
-                <input name="timeline" required maxlength="200" />
+                <input name="timeline" id="timeline" required maxlength="200" />
 
                 <label for="project-description">Description of project</label>
                 <p style="margin: 0px">Please include expected dimesions</p>
                 <textarea
                   name="project-description"
+                  id=""
+                  project-description
                   required
                   maxlength="200"
                 ></textarea>

@@ -98,101 +98,94 @@
             <!-- Content -->
 
             <div class="column" style="align-items: center">
-              <div class="row">
-                <img
-                  width="100%"
-                  id="home-image"
-                  style="overflow: hidden; object-fit: cover"
-                  src="./images/moth-header.png"
-                  alt="Illustration in purple and blue ink and black marker of Jenni saying “Welcome!” She’s sitting at a laptop, surrounded by a stack of books, pens, and a steaming coffee cup. 
-"
-                />
+              <div
+                class="column"
+                style="
+                  background-image: url(./images/moth-header.png);
+                  padding: 100px;
+                  background-position: center; /* Center the image */
+                  background-repeat: no-repeat; /* Do not repeat the image */
+                  background-size: cover;
+                "
+              >
+                <div
+                  class="column"
+                  style="
+                    background-color: rgba(225, 225, 225, 0.8);
+                    align-items: center;
+                    place-items: center center;
+                    padding: 30px;
+                    border-radius: 30px;
+                  "
+                >
+                  <h1 style="display: flex; margin: 0">
+                    Painting Commissions fiber art by local Philadelphia Artist
+                  </h1>
+
+                  <button
+                    onclick="location.href = './portfolio/fiber-art.html'"
+                    type="button"
+                  >
+                    Commission Me !
+                  </button>
+                </div>
               </div>
-              <!--  -->
-              <h1>Painting Commissions and Upcycled Fiber Art</h1>
 
               <hr
                 style="
                   height: 2px;
                   background-color: #41320d;
                   border: none;
+
                   width: 100%;
                   margin: 20px;
                 "
               />
 
-              <div class="row" style="gap: 30px">
-                <div class="column">
-                  <img
-                    width="375px"
-                    height="375px"
-                    style="overflow: hidden; object-fit: cover"
-                    src="./images/startquilt.jpg"
-                    alt=""
-                  />
-                  <button
-                    onclick="location.href = './portfolio/fiber-art.html'"
-                    type="button"
-                  >
-                    Fiber Art
-                  </button>
-                </div>
-
-                <div class="column">
-                  <img
-                    style="object-fit: cover"
-                    src="./images/mushroom.png"
-                    alt=""
-                    width="375px"
-                    height="375px"
-                    style="overflow: hidden; object-fit: cover"
-                  />
-
-                  <button
-                    onclick="location.href = './portfolio/fiber-art.html'"
-                    type="button"
-                  >
-                    Lino Cut
-                  </button>
-                </div>
-
-                <div class="column">
-                  <img
-                    width="375px"
-                    height="375px"
-                    style="
-                      overflow: hidden;
-                      object-fit: cover;
-                      object-position: left;
-                    "
-                    src="./images/bird2.jpg"
-                    alt=""
-                  />
+              <div class="row" style="place-items: center center; gap: 50px">
+                <div class="column" style="place-items: center center">
+                  <h2>Hi, I'm Violet</h2>
+                  <p>
+                    I love making art, and new friends! I am happy to be here!
+                  </p>
                   <button
                     onclick="location.href = './portfolio/painting.html'"
                     type="button"
                   >
-                    Paintings
+                    Check out my painting portfolio
                   </button>
                 </div>
-
                 <div class="column">
                   <img
-                    width="375px"
-                    height="375px"
-                    style="
-                      overflow: hidden;
-                      object-fit: cover;
-                      object-position: top;
-                    "
-                    src="./images/green-white-dress2.png"
+                    id="workspace-image"
+                    src="./images/workspace.jpg"
                     alt=""
                   />
+                </div>
+              </div>
+
+              <hr
+                style="
+                  height: 2px;
+                  background-color: #41320d;
+
+                  border: none;
+                  width: 100%;
+                  margin: 20px;
+                "
+              />
+
+              <div id="contact-cta">
+                <div class="column">
+                  <h2>Work with me</h2>
+                  <p>
+                    I love making art, and new friends! I am happy to be here!
+                  </p>
                   <button
-                    onclick="location.href = './portfolio/costumes.html'"
+                    onclick="location.href = './contact.html'"
                     type="button"
                   >
-                    Costumes
+                    Contact me
                   </button>
                 </div>
               </div>

@@ -14,6 +14,33 @@
   --secondary: #8b7546;
 }
 
+#contact-cta {
+  background-color: #41320d;
+  border-radius: 10px;
+
+  padding: 30px;
+  color: white;
+  width: 100%;
+}
+
+#contact-cta div {
+  place-items: center center;
+}
+
+#contact-cta div h2,
+#contact-cta div p,
+#contact-cta div button {
+  margin: 0;
+}
+
+#workspace-image {
+  object-position: left;
+  filter: sepia(50%);
+  overflow: hidden;
+  object-fit: cover;
+  object-position: center;
+  max-height: 400px;
+}
 /* Body and Wrappers */
 .content {
   width: 500px;
@@ -28,6 +55,9 @@ header {
   /* add color here to change header color*/
   box-shadow: 0px 3px 0px 0px var(--primary);
   background-color: #f6f4ee;
+  background-image: url("./../../images/star.png");
+  background-repeat: repeat;
+  background-position: center;
 }
 
 #main-wrapper {
@@ -349,7 +379,10 @@ footer div {
 
 #footer-wrapper {
   padding: 2em 0 2em 0;
-  background-color: var(--primary);
+  background-color: #f6f4ee;
+  background-image: url("./../../images/star.png");
+  background-repeat: repeat;
+  background-position: center;
 }
 
 /* Logo */
@@ -499,7 +532,6 @@ footer div {
   #header-wrapper {
     padding: 3em 0 1em 0;
     text-align: center;
-    background-color: #f6f4ee;
   }
 
   /* Header */

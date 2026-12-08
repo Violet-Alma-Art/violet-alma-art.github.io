@@ -10,16 +10,18 @@
 }
 
 :root {
-  --primary: #d8cbb1;
-  --secondary: #8b7546;
+  --primary: #f6f4ee;
+  --secondary: #9c864aff;
+  --tertiary: #ebe6d6ff;
+  --text-color: #41320d;
 }
 
 #contact-cta {
-  background-color: #41320d;
+  background-color: var(--tertiary);
   border-radius: 10px;
-
-  padding: 30px;
-  color: white;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  color: var(--text-color);
   width: 100%;
 }
 
@@ -53,8 +55,8 @@ header {
 
 #header-wrapper {
   /* add color here to change header color*/
-  box-shadow: 0px 3px 0px 0px var(--primary);
-  background-color: #f6f4ee;
+  box-shadow: 0px 3px 0px 0px var(--tertiary);
+  background-color: var(--primary);
   background-image: url("./../../images/star.png");
   background-repeat: repeat;
   background-position: center;
@@ -80,7 +82,7 @@ body {
   font-family: CreatoDisplayRegular;
   font-size: 13pt;
   line-height: 2.25em;
-  color: #41320d;
+  color: var(--text-color);
 }
 
 p {
@@ -107,7 +109,13 @@ a:hover {
 
 hr {
   border: 0;
-  border-top: solid 1px #eee;
+  border-top: solid 1px var(--text-color);
+  height: 2px;
+  background-color: var(--text-color);
+
+  border: none;
+  width: 100%;
+  margin: 20px;
 }
 
 .booktitle {
@@ -204,10 +212,11 @@ form select {
   font-weight: 800;
   margin: 0.5em 0 0.5em 0;
   font-size: 1em;
-  color: var(--secondary);
+  color: var(--text-color);
 }
 form select {
   padding: 10px;
+  color: var(--text-color);
 }
 form input,
 form select,
@@ -215,6 +224,7 @@ form textarea {
   border-radius: 8px;
   border: solid 1px var(--secondary);
   width: stretch;
+  color: var(--text-color);
 }
 
 form input:focus,
@@ -226,11 +236,13 @@ form textarea:focus {
 form input {
   line-height: 3em;
   padding: 0 1em;
+  color: var(--text-color);
 }
 
 form textarea {
   min-height: 9em;
   padding: 1em;
+  color: var(--text-color);
 }
 
 /* Button */
@@ -278,7 +290,7 @@ button,
 #nav ul li span {
   font-weight: 800;
   letter-spacing: 0.15em;
-  color: #41320d;
+  color: var(--text-color);
   text-decoration: none;
   border-radius: 6px;
   padding: 0.5em 1em 0.5em 1em;
@@ -291,7 +303,7 @@ button,
 #nav ul li.current a,
 #nav ul li.current div .dropbtn {
   background: var(--secondary);
-  color: #fff;
+  color: white;
 }
 #nav ul li.current div div {
   background: white;
@@ -346,7 +358,7 @@ button,
 .dropdown-content {
   display: none;
   position: absolute;
-  background-color: #f9f9f9;
+  background-color: white;
   min-width: 160px;
   box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
   z-index: 1;
@@ -379,7 +391,7 @@ footer div {
 
 #footer-wrapper {
   padding: 2em 0 2em 0;
-  background-color: #f6f4ee;
+  background-color: var(--primary);
   background-image: url("./../../images/star.png");
   background-repeat: repeat;
   background-position: center;
@@ -388,7 +400,7 @@ footer div {
 /* Logo */
 
 #logo h1 {
-  color: #41320d;
+  color: var(--text-color);
   font-weight: 400;
   font-size: 3.25em;
   letter-spacing: 0.05em;

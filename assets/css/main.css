@@ -11,7 +11,7 @@
 
 :root {
   --primary: #f6f4ee;
-  --secondary: #9c864aff;
+  --secondary: #65552fff;
   --tertiary: #ebe6d6ff;
   --text-color: #41320d;
 }
@@ -45,6 +45,7 @@
   object-position: center;
   max-height: 400px;
 }
+
 /* Body and Wrappers */
 .content {
   width: 500px;

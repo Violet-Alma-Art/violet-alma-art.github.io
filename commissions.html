@@ -122,7 +122,7 @@
                   name="access_key"
                   value="da55930a-58b4-462e-a4ed-5a2940bae036"
                 />
-                <label>Name</label>
+                <label for="name">Name</label>
                 <input
                   type="text"
                   name="name"
@@ -130,7 +130,7 @@
                   width="inhert"
                   maxlength="20"
                 />
-                <label>Email</label>
+                <label for="email">Email</label>
                 <input
                   type="email"
                   name="email"
@@ -139,7 +139,7 @@
                   pattern="/^[a-zA-Z0-9.!#$%&’*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/"
                 />
 
-                <label>Type of project</label>
+                <label for="project-type">Type of project</label>
                 <select name="project-type" id="project-typet">
                   <option value="">--Please choose an option--</option>
                   <option value="watercolor-animals">
@@ -152,12 +152,16 @@
                   <option value="other">Other (please describe below)</option>
                 </select>
 
-                <label>Prefered Timeline</label>
+                <label for="timeline">Prefered Timeline</label>
                 <input name="timeline" required maxlength="200" />
 
-                <label>Description of project</label>
+                <label for="project-description">Description of project</label>
                 <p style="margin: 0px">Please include expected dimesions</p>
-                <textarea name="message" required maxlength="200"></textarea>
+                <textarea
+                  name="project-description"
+                  required
+                  maxlength="200"
+                ></textarea>
                 <button type="submit">Submit Form</button>
               </form>
             </div>
